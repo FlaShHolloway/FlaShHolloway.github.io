@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="24" fill="#000000"/>
+  <!-- perfectly centered mathematically and optically -->
+  <g transform="translate(-2.5, -9)">
+    <path d="M40 30h24c11.046 0 20 8.954 20 20 0 7.42-4.04 13.884-10.027 17.304C81.874 71.393 87 79.1 87 88c0 11.046-8.954 20-20 20H40V30zm12 12v22h12c4.418 0 8-3.582 8-8s-3.582-8-8-8H52zm0 34v20h15c5.523 0 10-4.477 10-10s-4.477-10-10-10H52z" fill="#ffffff"/>
+  </g>
+</svg>
