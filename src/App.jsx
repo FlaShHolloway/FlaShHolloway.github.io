@@ -122,7 +122,8 @@ function App() {
         {/* Impact Stats - INVERTED TO BLACK with Staggered Reveal */}
         <section className="w-full bg-black text-white px-5 md:px-12 py-16 md:py-32 overflow-hidden relative z-10">
           <div className="max-w-[1400px] mx-auto w-full">
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-12 md:gap-16">
+            {/* Changed from grid-cols-1 to grid-cols-2 on mobile */}
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12 md:gap-16">
               <FadeIn delay={0.1}>
                 <div className="flex flex-col">
                   <span className="font-display italic text-6xl md:text-7xl lg:text-8xl mb-2 md:mb-4 text-white">3+</span>
@@ -135,7 +136,8 @@ function App() {
                   <span className="text-[10px] md:text-[11px] uppercase tracking-[0.15em] text-white/50">Projects Built</span>
                 </div>
               </FadeIn>
-              <FadeIn delay={0.3}>
+              {/* Added col-span-2 on mobile to center/balance the last item */}
+              <FadeIn delay={0.3} className="col-span-2 md:col-span-1">
                 <div className="flex flex-col">
                   <span className="font-display italic text-6xl md:text-7xl lg:text-8xl mb-2 md:mb-4 text-white">2</span>
                   <span className="text-[10px] md:text-[11px] uppercase tracking-[0.15em] text-white/50">Int'l Publications</span>
@@ -388,12 +390,10 @@ function App() {
 
         {/* Footer Bottom Bar */}
         <div className="max-w-[1400px] mx-auto w-full mt-16 md:mt-20 pt-6 md:pt-8 border-t border-white/10">
-           <FadeIn delay={0.3}>
-             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-[9px] md:text-[10px] uppercase tracking-[0.1em] text-white/40">
-                <span>© {new Date().getFullYear()} Bhumit Jograna. All Rights Reserved.</span>
-                <span>Crafted with precision</span>
-             </div>
-           </FadeIn>
+           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-[9px] md:text-[10px] uppercase tracking-[0.1em] text-white/40">
+              <span>© {new Date().getFullYear()} Bhumit Jograna. All Rights Reserved.</span>
+              <span>Crafted with precision</span>
+           </div>
         </div>
       </footer>
     </div>
