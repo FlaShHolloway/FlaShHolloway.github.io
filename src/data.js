@@ -75,6 +75,20 @@ export const projects = [
     private: true
   },
   {
+    name: "NSE Stock Breakout Screener",
+    tech: "Python • Flask • WebSockets • pandas • NumPy • TA-Lib • yfinance",
+    desc: "Full-stack quantitative stock screening, interactive chart analysis, and walk-forward OHLC backtesting platform for 2,675+ NSE-listed equities. Features algorithmic Macro Descending Trendline detection, VCP & Volume Profile scoring, intraday screening, and zero-lookahead simulation.",
+    tags: ["FinTech", "Quant", "Self-Hosted"],
+    private: true
+  },
+  {
+    name: "Comfy Studio",
+    tech: "React 19 • TypeScript • Express • Vite • Tailwind CSS • SSE • ComfyUI",
+    desc: "Frontend and orchestration backend for ComfyUI featuring dedicated workflow forms, SHA-256 content-addressed upload deduplication, prompt graph compilation, SSE progress streaming, instance process supervision, and dynamic workflow/page plugin loading.",
+    tags: ["Generative AI", "ComfyUI", "Web App"],
+    private: true
+  },
+  {
     name: "SQLPilot",
     tech: "Python • FastAPI • sqlparse • OpenAI API",
     desc: "An AI-powered MySQL tool-calling toolkit with fine-grained security constraints. Provides LLMs with structured, constraint-enforced access to MySQL databases via OpenAI-compatible function calling. Features SQL Guard validation, column-level blocking, paginated results, and a pip-installable API.",

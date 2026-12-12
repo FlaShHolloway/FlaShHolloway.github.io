@@ -1,112 +1,50 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap');
 
 @theme {
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-serif: 'Newsreader', serif;
-  --font-display: 'Instrument Serif', serif;
-  
-  /* Minimalist Black & White Palette */
-  --color-accent: #000000; /* Pure black */
-  --color-bg-main: #FFFFFF; /* Pure white */
-  --color-bg-surface: #F7F7F7; /* Very slight gray for hover states/surfaces */
-  --color-text-main: #000000; /* Pure black */
-  --color-text-muted: #666666; /* Clean mid-gray */
-  --color-border-subtle: rgba(0, 0, 0, 0.12); /* Slightly stronger border for definition */
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'Azeret Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 body {
-  background-color: var(--color-bg-main);
-  color: var(--color-text-main);
+  background-color: #F2F5FA;
+  color: #0A1128;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Subtle, single-color grid */
-.bg-pattern {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image: radial-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
-  background-size: 32px 32px;
-  mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
-}
-
-/* Premium film grain */
-.bg-noise {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-}
-
-::selection {
-  background: var(--color-accent);
-  color: #ffffff;
-}
-
-/* Invert selection color inside dark sections and hover states */
-.bg-black ::selection,
-.hover\:bg-black:hover ::selection {
-  background: #ffffff;
-  color: #000000;
-}
-
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #F2F5FA;
 }
 ::-webkit-scrollbar-thumb {
-  background: #E5E5E5;
-  border-radius: 10px;
+  background: #C5D0E6;
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent);
+  background: #1428A0;
 }
 
-.thin-border {
-  border-color: var(--color-border-subtle);
+@keyframes tech-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
-.text-stroke {
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.25);
+.animate-tech-marquee {
+  display: flex;
+  width: max-content;
+  animation: tech-marquee 32s linear infinite;
 }
 
-/* Abstract Background Animations */
-@keyframes float {
-  0%, 100% { transform: translate(0px, 0px) scale(1); }
-  50% { transform: translate(30px, 50px) scale(1.05); }
+.animate-tech-marquee:hover {
+  animation-play-state: paused;
 }
 
-@keyframes float-reverse {
-  0%, 100% { transform: translate(0px, 0px) scale(1); }
-  50% { transform: translate(-40px, -40px) scale(0.95); }
-}
-
-@keyframes morph {
-  0% { border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%; }
-  34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
-  67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
-  100% { border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%; }
-}
-
-.animate-blob {
-  animation: morph 15s ease-in-out infinite, float 22s ease-in-out infinite;
-}
-
-.animate-blob-reverse {
-  animation: morph 18s ease-in-out infinite reverse, float-reverse 26s ease-in-out infinite;
-}
-
-.animate-blob-slow {
-  animation: morph 24s ease-in-out infinite, float 34s ease-in-out infinite reverse;
-}

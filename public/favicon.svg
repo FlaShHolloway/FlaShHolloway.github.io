@@ -1,7 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
-  <rect width="120" height="120" rx="24" fill="#000000"/>
-  <!-- perfectly centered mathematically and optically -->
-  <g transform="translate(-2.5, -9)">
-    <path d="M40 30h24c11.046 0 20 8.954 20 20 0 7.42-4.04 13.884-10.027 17.304C81.874 71.393 87 79.1 87 88c0 11.046-8.954 20-20 20H40V30zm12 12v22h12c4.418 0 8-3.582 8-8s-3.582-8-8-8H52zm0 34v20h15c5.523 0 10-4.477 10-10s-4.477-10-10-10H52z" fill="#ffffff"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bj-bg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A34C4" />
+      <stop offset="55%" stop-color="#1428A0" />
+      <stop offset="100%" stop-color="#0A1766" />
+    </linearGradient>
+  </defs>
+
+  <!-- Klein Blue rounded badge -->
+  <rect width="120" height="120" rx="30" fill="url(#bj-bg)" />
+  <rect x="3" y="3" width="114" height="114" rx="27" stroke="#C8F904" stroke-opacity="0.24" stroke-width="2" />
+
+  <!-- Geometric BJ monogram in Electric Lime -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M20 30H41C49.5 30 55 35 55 43.5C55 49.5 51.8 54 47 56.2C53 58.3 57 63.8 57 71.5C57 82.5 49.5 90 39.5 90H20V30ZM31 40V52H40C43.8 52 46 49.6 46 46C46 42.4 43.8 40 40 40H31ZM31 61.5V80H40.5C44.8 80 47.5 76.5 47.5 70.8C47.5 65 44.8 61.5 40.5 61.5H31Z"
+    fill="#C8F904"
+  />
+  <path
+    d="M74 30H98V70C98 82.8 89.5 91 77.5 91C70.2 91 65.2 87.5 62.5 81.8L71.2 75C72.8 78.4 75 80.2 78 80.2C83.4 80.2 86.8 76.6 86.8 70V40.5H74V30Z"
+    fill="#C8F904"
+  />
 </svg>
